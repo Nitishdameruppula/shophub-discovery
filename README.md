@@ -1,32 +1,42 @@
-# Discover Products - E-commerce Product Discovery Platform
+# ShopHub - E-commerce Product Discovery Platform
 
-A modern, responsive e-commerce product discovery platform built with React and Vite, featuring dynamic product filtering, search functionality, and mobile-first responsive design.
+A modern, responsive e-commerce product discovery platform built with React 19 and Vite, featuring dynamic product filtering, multi-page routing, search functionality, and mobile-first responsive design.
 
 ## 🌟 Features
 
+- **Multi-Page Architecture**: React Router powered navigation with dedicated pages for Shop, About, Contact, and FAQ
 - **Product Discovery**: Browse products from FakeStore API with real-time data fetching
 - **Advanced Filtering**: Filter by category and price range with instant results
-- **Search Functionality**: Real-time search across product titles and descriptions
+- **Global Search**: Real-time search across product titles and descriptions (persists across pages)
 - **Responsive Design**: Fully responsive layout for mobile, tablet, and desktop views
-- **Modern UI/UX**: Clean, intuitive interface with smooth animations and transitions
+- **Modern UI/UX**: Clean, intuitive interface with smooth animations and gradient styling
 - **SEO Optimized**: Proper meta tags, schema markup, and semantic HTML
-- **Performance**: Optimized DOM size, efficient state management with React hooks
+- **Performance**: Optimized with Vite, efficient state management with React Context
 - **Accessibility**: ARIA labels, semantic HTML, keyboard navigation support
 
 ## 📋 Project Structure
 
 ```
-DiscoverProducts/
+ShopHub/
 ├── src/
 │   ├── Components/
-│   │   ├── Header/          # Header with search functionality
+│   │   ├── Header/          # Header with navigation and search
 │   │   ├── Filter/          # Sidebar filters (category & price)
 │   │   ├── Products/        # Product grid display
 │   │   └── Footer/          # Footer section
-│   ├── App.jsx              # Main application component
+│   ├── Pages/
+│   │   ├── Shop.jsx         # Main shop page with filtering
+│   │   ├── About.jsx        # Company information
+│   │   ├── Contact.jsx      # Contact form & info
+│   │   └── FAQ.jsx          # Expandable FAQ items
+│   ├── Context/
+│   │   └── SearchContext.jsx  # Global search state management
+│   ├── App.jsx              # Main router configuration
 │   ├── App.css              # Global styles
 │   ├── main.jsx             # Entry point
 │   └── index.css            # Global reset styles
+├── public/
+│   └── _redirects           # Netlify routing configuration
 ├── index.html               # HTML with SEO meta tags
 ├── package.json             # Project dependencies
 └── vite.config.js          # Vite configuration
@@ -42,12 +52,27 @@ DiscoverProducts/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/DiscoverProducts.git
-cd DiscoverProducts
+git clone https://github.com/yourusername/shophub-discovery.git
+cd shophub-discovery
 ```
 
 2. Install dependencies:
 ```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open http://localhost:5174 in your browser
+
+### Build for Production
+```bash
+npm run build
+npm run preview
+```
 npm install
 ```
 
