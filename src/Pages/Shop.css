@@ -1,0 +1,41 @@
+.shop-layout {
+  flex: 1;
+  width: 100%;
+  max-width: 100%;
+  padding: 2rem 1rem;
+  display: flex;
+  gap: 2rem;
+  margin: 0 auto;
+  margin-top: 2rem;
+}
+
+.shop-layout > * {
+  flex-shrink: 0;
+}
+
+.shop-layout > .products-container {
+  flex: 1;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .shop-layout {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .shop-layout > * {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-layout {
+    gap: 1rem;
+    padding: 1rem 0.75rem;
+    margin-top: 1rem;
+  }
+}
